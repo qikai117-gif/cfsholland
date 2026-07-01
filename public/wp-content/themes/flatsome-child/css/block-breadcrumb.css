@@ -1,0 +1,24 @@
+/*====================面包屑====================*/
+.breadcrumb li {
+    margin: 0;
+    display: inline-block;
+    position: relative;
+    margin: 0 !important;
+}
+
+/* 隐藏最后一个面包屑（产品名） */
+#breadcrumbs .breadcrumb-item:last-child,
+#breadcrumbs .breadcrumb-item:last-child::after {
+  display: none !important;
+}
+
+/* 去掉倒数第二个的分隔符 */
+#breadcrumbs .breadcrumb-item:nth-last-child(2)::after {
+  display: none !important;
+}
+
+/*====================隐藏分类的面包屑和标题====================*/
+
+.archive .page-title-inner{
+    display: none;
+}

@@ -1,0 +1,11 @@
+/* ==================== Tabs内容 ==================== */
+
+/* 面板淡入淡出动画 */
+.tab-panels .panel {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.tab-panels .panel.active {
+    opacity: 1;
+}

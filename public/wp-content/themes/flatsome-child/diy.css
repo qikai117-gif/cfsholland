@@ -1,0 +1,13 @@
+
+@media (min-width: 851px) {
+    .rotate-90 {
+      transform: rotate(90deg);
+    }
+    .rotate-180 {
+      transform: rotate(180deg);
+    }
+    .rotate-360 {
+      transform: rotate(360deg);
+    }
+
+}
