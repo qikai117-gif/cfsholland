@@ -15,6 +15,11 @@ Use these settings:
 - Build command: leave empty
 - Build output directory: `public`
 
+Current Pages project:
+
+- Project: `cfsholland`
+- Default domain: `https://cfsholland.pages.dev`
+
 ## Local Preview
 
 Run a local static preview from the repository root:
